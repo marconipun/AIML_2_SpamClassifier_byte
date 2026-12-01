@@ -1,0 +1,11 @@
+message,predicted_label,confidence
+Are we still meeting outside the library at 4?,ham,0.999218
+Congratulations! You won a cash prize. Call now to claim your reward.,spam,0.99966
+I left the charger on your desk. See you tomorrow.,ham,0.972658
+FREE entry! Text WIN to 80080 for a chance to win a holiday.,spam,0.981763
+Can you pick up some milk on your way home?,ham,0.999003
+URGENT! Your number has been selected for a bonus. Reply CLAIM now.,spam,0.993984
+The lecture has moved to room 204 today.,ham,0.991377
+Winner! Call our prize hotline today to collect your voucher.,spam,0.995118
+Running ten minutes late. I will meet you at the station.,ham,0.985239
+Exclusive offer! Reply YES now to receive your free ringtone.,spam,0.977374
